@@ -14,6 +14,8 @@ Curso de **bioinformática práctica para maestría**, en español. Cada lecció
 
 ## 📖 Libro del curso
 
+<a href="https://github.com/juvenalyosa/bioinformatica-practica/blob/main/libro/bioinformatica-practica.pdf"><img src="assets/libro/portada.png" alt="Portada del libro «Bioinformática Práctica — De la secuencia al sistema», de Juvenal Yosa, PhD" width="260" align="left"></a>
+
 **Bioinformática Práctica — De la secuencia al sistema** · Juvenal Yosa, PhD (2026)
 
 El libro acompaña al curso capítulo a capítulo: la teoría completa, las ecuaciones y los ejemplos resueltos que cada
@@ -21,6 +23,10 @@ notebook reproduce. Cada lección de Colab enlaza a su capítulo y cada capítul
 
 📕 **[Leer el libro (PDF)](https://github.com/juvenalyosa/bioinformatica-practica/blob/main/libro/bioinformatica-practica.pdf)** ·
 [descarga directa](https://raw.githubusercontent.com/juvenalyosa/bioinformatica-practica/main/libro/bioinformatica-practica.pdf)
+
+*Haga clic en la portada para abrir el libro.*
+
+<br clear="left">
 
 > 🔒 **Licencia de solo lectura.** © 2026 Juvenal Yosa, PhD. Todos los derechos reservados. El libro puede leerse,
 > pero no se permite copiarlo, redistribuirlo ni compartirlo (total o parcialmente), usarlo con fines comerciales,
